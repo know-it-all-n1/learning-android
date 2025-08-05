@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">LearningAndroid</string>
+    <string name="about_me">Hi 🖐,\n\nMy name is Jose Manuel, I am a Software Engineering student at
+        the Technical University of Madrid.\n\nI am driven by innovation an my passion to learn an get
+        new skills to build the future.\n\nI am building this app to learn to develop android apps, I
+        am following the book: Android for Absolute Beginners: Getting Started with Mobile Apps
+        Development Using the Android Java SDK, in case you want to know my learning path to
+        Android development.
+    </string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
